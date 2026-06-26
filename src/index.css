@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  /* Premium Palette */
+  --color-obsidian: #0B0C10;
+  --color-carbon: #12141C;
+  --color-crimson: #D30000;
+  --color-silver: #EAEAEA;
+
+  /* High-Octane Typography */
+  --font-display: "Oswald", sans-serif;
+  --font-sans: "Inter", sans-serif;
+}
