@@ -15,9 +15,9 @@ export default function Hero() {
       {/* 3. Foreground Text Content Layout */}
       <div className="relative z-20 max-w-7xl w-full mx-auto px-6 md:px-12 py-20 flex flex-col items-start text-left">
         <h1 className="font-display text-4xl md:text-7xl font-black uppercase tracking-tight text-white max-w-2xl leading-none">
-          JOSEF W/MARIYAM <span className="text-crimson">/</span><br />
+          YOSEPH W/MARIAM <span className="text-crimson">/</span><br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">
-            NEXT-GEN FOOTBALL EDITOR.
+            NEXT-GEN  EDITOR.
           </span>
         </h1>
 
